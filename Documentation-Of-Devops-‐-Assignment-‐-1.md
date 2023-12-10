@@ -2,7 +2,7 @@ Q1: Virtualization
 
 1.Download and install Virtual Box 
 
-![Screenshot (10)](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/92cbba32-546c-493c-a324-33748540982f)
+![Virtual Box VM](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/0dc8a637-9cbe-4464-8ff0-a81e869a16c5)
 
 2.Download the Ubuntu VM from osboxes.org 
         
@@ -10,7 +10,7 @@ a.Image: Ubuntu 23.10 Mantic Minotaur
        
 b.Type: VirtualBox (VDI) 64bit
 
-![Screenshot (48)](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/dfc211cf-a859-4995-963f-6e56c51d47bb)
+![Ubuntu VM](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/eae7b0fa-19ee-43cd-b657-178093067ce3)
 
 3.Import the Ubuntu VM in the virtual box by creating a new VM
 
@@ -18,7 +18,9 @@ b.Type: VirtualBox (VDI) 64bit
 
 4.The screenshot of the login screen of the Ubuntu OS
 
-![Screenshot (14)](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/dc560762-e6f7-448e-ba7a-0f01072b6741)
+![Ubuntu Login](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/3dbd1544-462d-4a5f-b102-63d8521b7309)
+
+![Ubuntu Login 2](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/768d8c5b-8328-4bce-bc7c-6764fcbcd24e)
 
 
 Q2: Git + GitHub 
@@ -47,6 +49,12 @@ d.Register Number:
       
 e.Area of Interest:
 
+![New Folder](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/c81a5b85-a1ee-407b-8eb8-f627e67c5ff5)
+
+![Details](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/1fa2fe6b-da3c-4aee-a75b-9c5902a3c5fd)
+
+![Reg-Num](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/20541c58-4040-4cd9-9268-4b8005640ac8)
+
 5.Add the file to the staging area. 
 
 6.Commit the file to the repo.
@@ -62,34 +70,42 @@ Q3: Jenkins
 
 1.Download and install Jenkins in the Ubuntu VM 
 
-![image](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/5877316c-690f-467b-a9db-05b57d6a9dd5)
+![jenkins](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/930f17c6-1f44-4730-9397-78824aafa7aa)
 
-![WhatsApp Image 2023-12-09 at 20 30 30_7554fb84](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/b2f9c254-c38b-418c-a8c5-666ea2244d2a)
+![jenkins 2](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/5e48bdd4-869c-4297-9ff0-8ee0202ddcb4)
+
+![Getting Started](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/e9e9c6da-dc4d-482d-b542-62a583d8108e)
+
+![Configuration](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/8e8f7961-5e2c-44a5-b23d-f3cce25466e6)
+
+![Ready](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/c5895531-18d5-4349-9807-026148384c0e)
 
 2.Configure Jenkins with the user name of your register number and take the screenshot of the homepage 
 
-![WhatsApp Image 2023-12-09 at 20 30 33_872f67dc](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/952bd73f-8f68-4a1c-92e4-f390797dc057)
+![Sign - in Page](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/ad0288cf-cc6f-4112-95c3-01b08b369fc2)
 
-![WhatsApp Image 2023-12-09 at 20 30 32_ff52667e](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/bd372761-44ac-4e12-a50a-015342e73daa)
+![Home Page](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/84e38615-7a35-46f7-a740-1f5bbfd704d0)
 
 3.Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 
 
-![WhatsApp Image 2023-12-09 at 20 30 34_4d644bd8](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/321826f5-edeb-4787-9d4a-4898583244e4)
+![Free Style Job](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/516ff375-6fc1-4005-9d72-b3ff227bf02c)
 
-![WhatsApp Image 2023-12-09 at 20 30 35_ac785256](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/3ecff9ab-37e9-44f4-9331-bfb56f447533)
+![Job Done](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/4ea38425-e27e-494b-ad8f-65c209954c66)
+
+![Output](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/d730dc67-9e11-40aa-8b4e-31e30645c9e3)
 
 
 Q4: Create react app 
 
 1.Create a basic react app
 
-![WhatsApp Image 2023-12-09 at 20 31 08_5fe38fa1](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/8890e820-ae1a-4d07-acf0-ad452b797efa)
+![React App Installation](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/c58814ef-d766-4010-afac-444a9f149ebb)
 
-![WhatsApp Image 2023-12-09 at 20 31 14_0caec6a4](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/ab925fc2-c3c7-46ca-9529-37dc475ab683)
+![React App Installation - !](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/3617cbd4-b54a-453a-b2ad-28eaec8bd5cd)
 
-![WhatsApp Image 2023-12-09 at 20 31 23_a3bbea82](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/c979aad5-4986-4388-9432-ad81b887e7c2)
+![React App](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/a59f266f-e239-47f8-9613-d4441dbe46e5)
 
-![WhatsApp Image 2023-12-09 at 20 31 19_3e0c0105](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/826dbb82-da2a-45bf-81e2-7ad51bf1843d)
+![React App Compilation](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/ff4c84d8-bcbe-4756-8cd8-5e472e96460e)
 
 2.Edit the app to display the below mentioned details: 
      
@@ -103,46 +119,42 @@ d.Register Number:
     
 e.Area of Interest:
 
-![WhatsApp Image 2023-12-09 at 20 31 43_4471ccd5](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/c9b79393-fb36-4ed9-a141-758b96691965)
+![React App With given Details](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/729de440-1a47-4014-81c1-6a14aded2a6b)
 
 3.Testing the app locally
-![WhatsApp Image 2023-12-09 at 20 31 44_dd8d0801](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/15326153-4d63-49a4-a540-3c95e1234d96)
+
+![React App Local Test](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/ca90054b-f5b0-42a9-804d-902fca6257a1)
 
 4.Deploy the same app in Github Pages 
 
-![WhatsApp Image 2023-12-09 at 20 31 58_6347d394](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/a75accbd-3e99-4e61-8612-819b37fc4673)
+![Deployment of React App](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/5f413f9a-549b-4036-bb19-d19db483a8bb)
 
-![WhatsApp Image 2023-12-09 at 20 31 59_9a05a3d1](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/83977810-d1e7-4f68-b333-62e2e17887a9)
+![Commit   Push](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/f41144b5-1709-4575-9156-09806a4d17b5)
 
-![WhatsApp Image 2023-12-09 at 20 31 59_6f43a3f1](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/5eb224e8-44ce-4fe3-b35d-213a00995175)
+![Deployment of React App 1](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/98dfdee2-c50e-4e98-afb8-9826fb3ff0c6)
 
-![WhatsApp Image 2023-12-09 at 20 31 52_5c20f57b](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/0a9a0ea6-d117-4523-a563-2905424f5615)
+![Total Deployment](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/12544dd6-08e5-439c-a5e7-acae98038ce7)
 
-![WhatsApp Image 2023-12-09 at 20 32 01_02e1092d](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/8d06e606-e633-43d9-8ea8-28483a670ef2)
-
-![WhatsApp Image 2023-12-09 at 20 32 03_4c5b6ac8](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/f4923989-7046-485c-a200-d6ea3c06998d)
+![After Deployment](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/1e2b068e-0ffb-4ec5-8af0-c3d7e41f4d97)
 
 
 Q5: Deploy the app in Github Pages via Jenkins
 
 1.Create a new freestyle job in Jenkins with the name of REGISTER_NUMBER_REACT_JOB 
 
-![WhatsApp Image 2023-12-09 at 20 32 23_18c42981](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/21ecdde6-f4e1-46a8-b859-d52b452e0129)
+![Deploy of React App New Job](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/ec8ef6d5-5f5c-4f1d-afdc-c717704f1d08)
 
 2.Automate the deployment of above created code in this job. The job should be successfully executed 
 
-![WhatsApp Image 2023-12-09 at 20 32 27_0f04161b](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/07ed33e4-27d3-4f5e-9886-f184eab980b6)
+![Deploy Status](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/af988a38-d9f7-4c2c-aa0f-d2bcccd7f58e)
 
-![WhatsApp Image 2023-12-09 at 20 32 25_1dce0209](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/20a8d770-08a0-42e0-ad60-a086f9fdd670)
+![Output of deploy 1](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/24fe2704-47df-478c-a995-b19c5a225b70)
 
-![WhatsApp Image 2023-12-09 at 20 32 25_b18957df](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/c4b95fbb-6ab3-4e0e-957e-2167178f1364)
+![Output of deploy 2](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/0c14ab51-7986-4ce9-be3c-8a3f459f59eb)
 
-![WhatsApp Image 2023-12-09 at 20 32 26_650add0f](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/7fa63c87-0c4e-4a42-8c7e-d401eb587ff4)
+![Output of Deploy 3](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/50987687-06d9-4ad2-8dfa-5f6e55afd5fa)
 
-![WhatsApp Image 2023-12-09 at 20 32 26_27166d5f](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/0a73edf0-3183-4e5d-8bd7-dc993df4c616)
-
-
-
+![Output of deploy 4](https://github.com/SivasakthiManivannan/siva_2121204/assets/146939533/ab34de4b-84db-492f-b49e-76c33ef2f9cf)
 
 
 
